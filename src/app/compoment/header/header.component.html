@@ -1,0 +1,27 @@
+<button (click)="increment()">Increment</button>
+
+<h2>Current Count: {{ count$ | async }}</h2>
+
+  <button (click)="decrement()">Decrement</button>
+
+  <button (click)="reset()">Reset Counter</button>
+  <button (click)="increment()">Increment</button>
+
+  <h2>Current Count: {{ count$ | async }}</h2>
+
+  <button (click)="decrement()">Decrement</button>
+
+  <button (click)="reset()">Reset Counter</button>
+  <mat-toolbar>
+    <button matIconButton class="example-icon" aria-label="Example icon-button with menu icon">
+      <mat-icon>menu</mat-icon>
+    </button>
+    <span>My App</span>
+    <span class="example-spacer"></span>
+    <button matIconButton class="example-icon favorite-icon" aria-label="Example icon-button with heart icon"(click)="navigateToUpload()">
+      <mat-icon>upload</mat-icon>
+    </button>
+    <button matIconButton class="example-icon" aria-label="Example icon-button with share icon"(click)="navigateToHome()">
+      <mat-icon>home</mat-icon>
+    </button>
+  </mat-toolbar>
